@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - Wanderlust Tours</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap)" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-icon">✈</span>
+                <span class="logo-text">Wanderlust</span>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="places.html" class="active">Places</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero" id="page-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Explore Destinations</h1>
+            <p>Discover the world's most beautiful places</p>
+        </div>
+    </section>
+
+    <main>
+        <!-- Filter Section -->
+        <section class="filter-section" id="filter">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="asia">Asia</button>
+                    <button class="filter-btn" data-filter="europe">Europe</button>
+                    <button class="filter-btn" data-filter="americas">Americas</button>
+                    <button class="filter-btn" data-filter="islands">Islands</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Places List -->
+        <section class="places-section section" id="places">
+            <div class="container">
+                <div class="places-grid">
+                    <!-- Asia -->
+                    <article class="place-card" data-category="asia">
+                        <div class="place-image">
+                            <img src="https://tse4.mm.bing.net/th/id/OIP.z6m8KAgLWEWmqahcusdZYwHaE8?pid=Api&h=220&P=0" alt="Bali, Indonesia">
+                            <div class="place-overlay">
+                                <a href="packages.html" class="btn btn-small">View Packages</a>
+                            </div>
+                        </div>
+                        <div class="place-info">
+                            <span class="place-country">Indonesia</span>
+                            <h3>Bali</h3>
+                            <p>Experience the magic of ancient temples, lush rice terraces, and pristine beaches in this tropical paradise.</p>
+                            <div class="place-meta">
+                                <span class="rating">⭐ 4.9</span>
+                                <span class="reviews">(2,341 reviews)</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="place-card" data-category="asia">
+                        <div class="place-image">
+                            <img src="https://tse3.mm.bing.net/th/id/OIP.cWi42cCdbpGpG1dsvV4ALQHaFL?pid=Api&h=220&P=0" alt="Kyoto, Japan">
+                            <div class="place-overlay">
+                                <a href="packages.html" class="btn btn-small">View Packages</a>
+                            </div>
+                        </div>
+                        <div class="place-info">
+                            <span class="place-country">Japan</span>
+                            <h3>Kyoto</h3>
+                            <p>Immerse yourself in Japanese culture with ancient temples, traditional geisha districts, and serene gardens.</p>
+                            <div class="place-meta">
+                                <span class="rating">⭐ 4.8</span>
+                                <span class="reviews">(1,856 reviews)</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="place-card" data-category="asia">
+                        <div class="place-image">
+                            <img src="https://tse2.mm.bing.net/th/id/OIP.YS-9BOZdQTs119RraNrNoAHaE0?pid=Api&h=220&P=0" alt="Bangkok, Thailand">
+                            <div class="place-overlay">
+                                <a href="packages.html" class="btn btn-small">View Packages</a>
+                            </div>
+                        </div>
+                        <div class="place-info">
+                            <span class="place-country">Thailand</span>
+                            <h3>Bangkok</h3>
+                            <p>Vibrant street life, ornate shrines, and a blend of modern malls with traditional floating markets.</p>
+                            <div class="place-meta">
+                                <span class="rating">⭐ 4.7</span>
+                                <span class="reviews">(3,102 reviews)</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Europe -->
+                    <article class="place-card" data-category="europe">
+                        <div class="place-image">
+                            <img src="https://tse2.mm.bing.net/th/id/OIP.ggGnTtztXU71CtsyNJIdUQHaFB?pid=Api&h=220&P=0" alt="Paris, France">
+                            <div class="place-overlay">
+                                <a href="packages.html" class="btn btn-small">View Packages</a>
+                            </div>
+                        </div>
+                        <div class="place-info">
+                            <span class="place-country">France</span>
+                            <h3>Paris</h3>
+                            <p>The City of Light awaits with iconic landmarks, world-class cuisine, and timeless romantic charm.</p>
+                            <div class="place-meta">
+                                <span class="rating">⭐ 4.9</span>
+                                <span class="reviews">(4,521 reviews)</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="place-card" data-category="europe">
+                        <div class="place-image">
+                            <img src="https://tse4.mm.bing.net/th/id/OIP.MqJER6nIIEB2LAIfznTpQwHaE7?pid=Api&h=220&P=0" alt="Venice, Italy">
+                            <div class="place-overlay">
+                                <a href="packages.html" class="btn btn-small">View Packages</a>
+                            </div>
+                        </div>
+                        <div class="place-info">
+                            <span class="place-country">Italy</span>
+                            <h3>Venice</h3>
+                            <p>Float through enchanting canals, discover Renaissance art, and savor authentic Italian cuisine.</p>
+                            <div class="place-meta">
+                                <span class="rating">⭐ 4.8</span>
+                                <span class="reviews">(2,987 reviews)</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="place-card" data-category="europe">
+                        <div class="place-image">
+                            <img src="https://tse3.mm.bing.net/th/id/OIP.8WVm-EaKZo9DmZP2qkl2BAHaHa?pid=Api&h=220&P=0" alt="London, UK">
+                            <div class="place-overlay">
+                                <a href="packages.html" class="btn btn-small">View Packages</a>
+                            </div>
+                        </div>
+                        <div class="place-info">
+                            <span class="place-country">United Kingdom</span>
+                            <h3>London</h3>
+                            <p>Historic landmarks, royal palaces, world-class museums, and vibrant multicultural neighborhoods.</p>
+                            <div class="place-meta">
+                                <span class="rating">⭐ 4.7</span>
+                                <span class="reviews">(3,654 reviews)</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Americas -->
+                    <article class="place-card" data-category="americas">
+                        <div class="place-image">
+                            <img src="https://tse1.mm.bing.net/th/id/OIP.cr8GIhQ-SlBTX2j2gEaJRQHaE8?pid=Api&h=220&P=0" alt="New York, USA">
+                            <div class="place-overlay">
+                                <a href="packages.html" class="btn btn-small">View Packages</a>
+                            </div>
+                        </div>
+                        <div class="place-info">
+                            <span class="place-country">USA</span>
+                            <h3>New York City</h3>
+                            <p>The city that never sleeps offers Broadway shows, iconic skylines, and endless entertainment.</p>
+                            <div class="place-meta">
+                                <span class="rating">⭐ 4.8</span>
+                                <span class="reviews">(5,124 reviews)</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="place-card" data-category="americas">
+                        <div class="place-image">
+                            <img src="https://tse3.mm.bing.net/th/id/OIP.ZtMc5PVmpXCVrn7i7-5paQHaE8?pid=Api&h=220&P=0" alt="Machu Picchu, Peru">
+                            <div class="place-overlay">
+                                <a href="packages.html" class="btn btn-small">View Packages</a>
+                            </div>
+                        </div>
+                        <div class="place-info">
+                            <span class="place-country">Peru</span>
+                            <h3>Machu Picchu</h3>
+                            <p>Ancient Incan citadel set high in the Andes Mountains, a UNESCO World Heritage Site.</p>
+                            <div class="place-meta">
+                                <span class="rating">⭐ 4.9</span>
+                                <span class="reviews">(1,876 reviews)</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Islands -->
+                    <article class="place-card" data-category="islands">
+                        <div class="place-image">
+                            <img src="https://tse1.mm.bing.net/th/id/OIP.KDdb_JCMO0Zb5L31MpMwigHaEK?pid=Api&h=220&P=0" alt="Maldives">
+                            <div class="place-overlay">
+                                <a href="packages.html" class="btn btn-small">View Packages</a>
+                            </div>
+                        </div>
+                        <div class="place-info">
+                            <span class="place-country">Maldives</span>
+                            <h3>Maldives Islands</h3>
+                            <p>Crystal-clear waters, overwater bungalows, and some of the world's best diving spots.</p>
+                            <div class="place-meta">
+                                <span class="rating">⭐ 4.9</span>
+                                <span class="reviews">(2,543 reviews)</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="place-card" data-category="islands">
+                        <div class="place-image">
+                            <img src="https://tse4.mm.bing.net/th/id/OIP.iDDPiwCOU5wl1CvQLg8SdQHaEK?pid=Api&h=220&P=0" alt="Santorini, Greece">
+                            <div class="place-overlay">
+                                <a href="packages.html" class="btn btn-small">View Packages</a>
+                            </div>
+                        </div>
+                        <div class="place-info">
+                            <span class="place-country">Greece</span>
+                            <h3>Santorini</h3>
+                            <p>Stunning sunsets, white-washed buildings with blue domes, and volcanic beaches.</p>
+                            <div class="place-meta">
+                                <span class="rating">⭐ 4.9</span>
+                                <span class="reviews">(3,211 reviews)</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="place-card" data-category="islands">
+                        <div class="place-image">
+                            <img src="https://tse3.mm.bing.net/th/id/OIP.GAjv3W2CSSedUwVzUXxc-QHaE4?pid=Api&h=220&P=0" alt="Hawaii, USA">
+                            <div class="place-overlay">
+                                <a href="packages.html" class="btn btn-small">View Packages</a>
+                            </div>
+                        </div>
+                        <div class="place-info">
+                            <span class="place-country">USA</span>
+                            <h3>Hawaii</h3>
+                            <p>Volcanic landscapes, tropical rainforests, pristine beaches, and rich Polynesian culture.</p>
+                            <div class="place-meta">
+                                <span class="rating">⭐ 4.8</span>
+                                <span class="reviews">(4,087 reviews)</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="place-card" data-category="asia">
+                        <div class="place-image">
+                            <img src="https://tse4.mm.bing.net/th/id/OIP.JqZUAQRVkrsKq3ZooeYoBgHaE8?pid=Api&h=220&P=0" alt="Dubai, UAE">
+                            <div class="place-overlay">
+                                <a href="packages.html" class="btn btn-small">View Packages</a>
+                            </div>
+                        </div>
+                        <div class="place-info">
+                            <span class="place-country">UAE</span>
+                            <h3>Dubai</h3>
+                            <p>Futuristic architecture, luxury shopping, desert adventures, and world-class entertainment.</p>
+                            <div class="place-meta">
+                                <span class="rating">⭐ 4.7</span>
+                                <span class="reviews">(2,876 reviews)</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo">
+                        <span class="logo-icon">✈</span>
+                        <span class="logo-text">Wanderlust</span>
+                    </div>
+                    <p>Creating unforgettable travel experiences since 2010. Let us take you on the journey of a lifetime.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="places.html">Places</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>📍 123 Travel Street, Adventure City</p>
+                    <p>📞 +1 (555) 123-4567</p>
+                    <p>✉️ hello@wanderlust.com</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Wanderlust Tours. All rights reserved. | Designed by Gangadhar</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.getElementById('nav-links');
+        
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            menuToggle.classList.toggle('active');
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Filter functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const placeCards = document.querySelectorAll('.place-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                const filter = btn.getAttribute('data-filter');
+                
+                placeCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

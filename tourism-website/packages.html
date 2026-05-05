@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Packages - Wanderlust Tours</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap)" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-icon">✈</span>
+                <span class="logo-text">Wanderlust</span>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="places.html">Places</a></li>
+                <li><a href="packages.html" class="active">Packages</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero packages-hero" id="page-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Travel Packages</h1>
+            <p>Curated experiences for every type of traveler</p>
+        </div>
+    </section>
+
+    <main>
+        <!-- Package Types -->
+        <section class="package-types section" id="package-types">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Choose Your Adventure</span>
+                    <h2 class="section-title">Package Categories</h2>
+                </div>
+                <div class="type-grid">
+                    <div class="type-card">
+                        <span class="type-icon">🏖️</span>
+                        <h3>Beach Getaways</h3>
+                        <p>Sun, sand, and relaxation</p>
+                    </div>
+                    <div class="type-card">
+                        <span class="type-icon">🏔️</span>
+                        <h3>Adventure Tours</h3>
+                        <p>Thrilling experiences await</p>
+                    </div>
+                    <div class="type-card">
+                        <span class="type-icon">💑</span>
+                        <h3>Honeymoon</h3>
+                        <p>Romantic escapes for couples</p>
+                    </div>
+                    <div class="type-card">
+                        <span class="type-icon">👨‍👩‍👧‍👦</span>
+                        <h3>Family Vacations</h3>
+                        <p>Fun for all ages</p>
+                    </div>
+                    <div class="type-card">
+                        <span class="type-icon">🏛️</span>
+                        <h3>Cultural Tours</h3>
+                        <p>Heritage & history</p>
+                    </div>
+                    <div class="type-card">
+                        <span class="type-icon">✨</span>
+                        <h3>Luxury Escapes</h3>
+                        <p>Premium experiences</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Packages Table -->
+        <section class="packages-table-section section" id="packages-table">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Compare & Choose</span>
+                    <h2 class="section-title">Our Travel Packages</h2>
+                </div>
+                <div class="table-wrapper">
+                    <table class="packages-table" id="travel-packages">
+                        <thead>
+                            <tr>
+                                <th>Package Name</th>
+                                <th>Destination</th>
+                                <th>Duration</th>
+                                <th>Inclusions</th>
+                                <th>Price (per person)</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-label="Package">
+                                    <div class="package-name">
+                                        <span class="package-badge budget">Budget</span>
+                                        Bali Bliss
+                                    </div>
+                                </td>
+                                <td data-label="Destination">Bali, Indonesia</td>
+                                <td data-label="Duration">5 Days / 4 Nights</td>
+                                <td data-label="Inclusions">
+                                    <ul class="inclusion-list">
+                                        <li>✓ 3-Star Hotel</li>
+                                        <li>✓ Breakfast</li>
+                                        <li>✓ Airport Transfer</li>
+                                        <li>✓ City Tour</li>
+                                    </ul>
+                                </td>
+                                <td data-label="Price" class="price">$599</td>
+                                <td data-label="Action">
+                                    <a href="contact.html" class="btn btn-small">Book Now</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td data-label="Package">
+                                    <div class="package-name">
+                                        <span class="package-badge standard">Standard</span>
+                                        Bali Explorer
+                                    </div>
+                                </td>
+                                <td data-label="Destination">Bali, Indonesia</td>
+                                <td data-label="Duration">7 Days / 6 Nights</td>
+                                <td data-label="Inclusions">
+                                    <ul class="inclusion-list">
+                                        <li>✓ 4-Star Hotel</li>
+                                        <li>✓ All Meals</li>
+                                        <li>✓ Private Transfers</li>
+                                        <li>✓ Temple Tours</li>
+                                        <li>✓ Spa Treatment</li>
+                                    </ul>
+                                </td>
+                                <td data-label="Price" class="price">$1,199</td>
+                                <td data-label="Action">
+                                    <a href="contact.html" class="btn btn-small">Book Now</a>
+                                </td>
+                            </tr>
+                            <tr class="featured">
+                                <td data-label="Package">
+                                    <div class="package-name">
+                                        <span class="package-badge premium">Premium</span>
+                                        Paris Romance
+                                    </div>
+                                </td>
+                                <td data-label="Destination">Paris, France</td>
+                                <td data-label="Duration">6 Days / 5 Nights</td>
+                                <td data-label="Inclusions">
+                                    <ul class="inclusion-list">
+                                        <li>✓ 5-Star Hotel</li>
+                                        <li>✓ Gourmet Dining</li>
+                                        <li>✓ Eiffel Tower Visit</li>
+                                        <li>✓ Louvre Skip-Line</li>
+                                        <li>✓ Seine River Cruise</li>
+                                        <li>✓ Wine Tasting</li>
+                                    </ul>
+                                </td>
+                                <td data-label="Price" class="price">$2,499</td>
+                                <td data-label="Action">
+                                    <a href="contact.html" class="btn btn-small btn-primary">Book Now</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td data-label="Package">
+                                    <div class="package-name">
+                                        <span class="package-badge luxury">Luxury</span>
+                                        Maldives Paradise
+                                    </div>
+                                </td>
+                                <td data-label="Destination">Maldives</td>
+                                <td data-label="Duration">5 Days / 4 Nights</td>
+                                <td data-label="Inclusions">
+                                    <ul class="inclusion-list">
+                                        <li>✓ Overwater Villa</li>
+                                        <li>✓ All-Inclusive</li>
+                                        <li>✓ Seaplane Transfer</li>
+                                        <li>✓ Diving/Snorkeling</li>
+                                        <li>✓ Couples Spa</li>
+                                        <li>✓ Sunset Cruise</li>
+                                    </ul>
+                                </td>
+                                <td data-label="Price" class="price">$4,999</td>
+                                <td data-label="Action">
+                                    <a href="contact.html" class="btn btn-small">Book Now</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td data-label="Package">
+                                    <div class="package-name">
+                                        <span class="package-badge budget">Budget</span>
+                                        Thailand Discovery
+                                    </div>
+                                </td>
+                                <td data-label="Destination">Bangkok & Phuket</td>
+                                <td data-label="Duration">8 Days / 7 Nights</td>
+                                <td data-label="Inclusions">
+                                    <ul class="inclusion-list">
+                                        <li>✓ 3-Star Hotels</li>
+                                        <li>✓ Breakfast</li>
+                                        <li>✓ Internal Flights</li>
+                                        <li>✓ Temple Tour</li>
+                                        <li>✓ Island Hopping</li>
+                                    </ul>
+                                </td>
+                                <td data-label="Price" class="price">$899</td>
+                                <td data-label="Action">
+                                    <a href="contact.html" class="btn btn-small">Book Now</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td data-label="Package">
+                                    <div class="package-name">
+                                        <span class="package-badge standard">Standard</span>
+                                        Japan Heritage
+                                    </div>
+                                </td>
+                                <td data-label="Destination">Tokyo & Kyoto</td>
+                                <td data-label="Duration">10 Days / 9 Nights</td>
+                                <td data-label="Inclusions">
+                                    <ul class="inclusion-list">
+                                        <li>✓ 4-Star Hotels</li>
+                                        <li>✓ Breakfast & Dinner</li>
+                                        <li>✓ JR Rail Pass</li>
+                                        <li>✓ Temple Visits</li>
+                                        <li>✓ Tea Ceremony</li>
+                                        <li>✓ Mt. Fuji Excursion</li>
+                                    </ul>
+                                </td>
+                                <td data-label="Price" class="price">$2,899</td>
+                                <td data-label="Action">
+                                    <a href="contact.html" class="btn btn-small">Book Now</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td data-label="Package">
+                                    <div class="package-name">
+                                        <span class="package-badge premium">Premium</span>
+                                        Greek Islands
+                                    </div>
+                                </td>
+                                <td data-label="Destination">Santorini & Mykonos</td>
+                                <td data-label="Duration">8 Days / 7 Nights</td>
+                                <td data-label="Inclusions">
+                                    <ul class="inclusion-list">
+                                        <li>✓ Boutique Hotels</li>
+                                        <li>✓ All Meals</li>
+                                        <li>✓ Ferry Transfers</li>
+                                        <li>✓ Wine Tour</li>
+                                        <li>✓ Sunset Sailing</li>
+                                        <li>✓ Volcano Tour</li>
+                                    </ul>
+                                </td>
+                                <td data-label="Price" class="price">$3,299</td>
+                                <td data-label="Action">
+                                    <a href="contact.html" class="btn btn-small">Book Now</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td data-label="Package">
+                                    <div class="package-name">
+                                        <span class="package-badge standard">Standard</span>
+                                        Dubai Delights
+                                    </div>
+                                </td>
+                                <td data-label="Destination">Dubai, UAE</td>
+                                <td data-label="Duration">5 Days / 4 Nights</td>
+                                <td data-label="Inclusions">
+                                    <ul class="inclusion-list">
+                                        <li>✓ 4-Star Hotel</li>
+                                        <li>✓ Breakfast</li>
+                                        <li>✓ Desert Safari</li>
+                                        <li>✓ Burj Khalifa Visit</li>
+                                        <li>✓ Dhow Cruise</li>
+                                    </ul>
+                                </td>
+                                <td data-label="Price" class="price">$1,499</td>
+                                <td data-label="Action">
+                                    <a href="contact.html" class="btn btn-small">Book Now</a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Special Offers -->
+        <section class="special-offers section" id="special-offers">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Limited Time</span>
+                    <h2 class="section-title">Special Offers</h2>
+                </div>
+                <div class="offers-grid">
+                    <div class="offer-card">
+                        <div class="offer-badge">25% OFF</div>
+                        <h3>Early Bird Discount</h3>
+                        <p>Book 60 days in advance and save 25% on any package</p>
+                        <span class="offer-code">Code: EARLY25</span>
+                    </div>
+                    <div class="offer-card">
+                        <div class="offer-badge">FREE</div>
+                        <h3>Kids Stay Free</h3>
+                        <p>Children under 12 stay and eat free on family packages</p>
+                        <span class="offer-code">Automatic</span>
+                    </div>
+                    <div class="offer-card">
+                        <div class="offer-badge">$200</div>
+                        <h3>Refer a Friend</h3>
+                        <p>Get $200 credit when your friend books their first trip</p>
+                        <span class="offer-code">Code: FRIEND200</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo">
+                        <span class="logo-icon">✈</span>
+                        <span class="logo-text">Wanderlust</span>
+                    </div>
+                    <p>Creating unforgettable travel experiences since 2010. Let us take you on the journey of a lifetime.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="places.html">Places</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>📍 123 Travel Street, Adventure City</p>
+                    <p>📞 +1 (555) 123-4567</p>
+                    <p>✉️ hello@wanderlust.com</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Wanderlust Tours. All rights reserved. | Designed by Gangadhar</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.getElementById('nav-links');
+        
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            menuToggle.classList.toggle('active');
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
